@@ -51,7 +51,7 @@ RajapakshaTravel/
 
 1. **Clone the repository** into your `htdocs` folder:
    ```
-   git clone https://github.com/<your-username>/RajapakshaTravel.git
+   git clone https://github.com/madawaMax/RajapakshaTravel.git
    ```
 2. **Install Composer dependencies** (required for Stripe & PHPMailer):
    ```
@@ -82,8 +82,36 @@ RajapakshaTravel/
 
 ## Screenshots
 
-*(Add screenshots of the home page, package listing, cart, checkout, and admin dashboard here)*
+### Home Page
+![Home Page](screenshots/home.png)
+
+### Cart Page
+![Cart Page](screenshots/cart.png)
+
+### About Page
+![About Page](screenshots/about.png)
+
+### Contact Page
+![Contact Page](screenshots/contact.png)
+
+### Invoice Page
+![Invoice Page](screenshots/invoice.png)
+
+### My Profile Page
+![My Profile Page](screenshots/myProfile.png)
+
+### Payment
+![Payment](screenshots/payment.png)
+
+### Sign In Page
+![Sign In Page](screenshots/signIn.png)
+
+### Sign Up Page
+![Sign Up Page](screenshots/signUp.png)
+
+### Admin Page
+![Admin Page](screenshots/adminPanel.png)
 
 ## Author
 
-Developed by [Your Name] as a university coursework project.
+Developed by Madawa Vishwajith as a university coursework project.
