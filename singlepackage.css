@@ -1,0 +1,35 @@
+
+body {
+    font-family: Arial, sans-serif;
+}
+.package-header {
+    background-image: url('Resources/background/background.jpg');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.package-header h1 {
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+.package-header p {
+    font-size: 1.2rem;
+}
+.feature-icon {
+    font-size: 2rem;
+    color: #007bff;
+}
+.price {
+    font-size: 1.5rem;
+    color: #28a745;
+    font-weight: bold;
+}
+footer {
+    background-color: #f8f9fa;
+    padding: 20px;
+}

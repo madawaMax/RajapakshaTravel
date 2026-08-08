@@ -1,0 +1,108 @@
+/* style.css */
+
+body {
+    background-color: #fcf8f8;
+    font-family: Arial, sans-serif;
+    color: #fff;
+    margin: 0;
+    padding: 0;
+}
+
+.container-fluid {
+    padding: 20px;
+}
+
+h1, h2, h5 {
+    color: #da8585;
+}
+
+table {
+    margin-top: 20px;
+    border-collapse: collapse;
+}
+
+table th,
+table td {
+    border: 1px solid #476b8a;
+    padding: 10px;
+    text-align: left;
+}
+
+table th {
+    background-color: #70abe6;
+}
+
+table td {
+    background-color: #356a9e;
+}
+
+table tfoot td {
+    font-weight: bold;
+}
+
+.btn-dark {
+    background-color: #22405e;
+    color: #f7d7d7;
+    border: none;
+}
+
+.btn-dark:hover {
+    background-color: #343a40;
+}
+
+.btn-warning {
+    background-color: #463d1a;
+    color: #b1adad;
+    border: none;
+}
+
+.btn-warning:hover {
+    background-color: #928d79;
+}
+
+hr {
+    border-top: 2px solid #ffffff;
+}
+
+.border-primary {
+    border-color: #007bff !important;
+}
+
+.border-success {
+    border-color: #28a745 !important;
+}
+
+.text-light {
+    color: #dcdcdc !important;
+}
+
+.text-white {
+    color: #ffffff !important;
+}
+
+.rounded {
+    border-radius: 10px;
+}
+
+.notice {
+    background-color: #bcd0c7;
+    padding: 15px;
+    border-left: 5px solid #28a745;
+}
+
+.notice label {
+    color: #000;
+}
+
+.footer-text {
+    color: #6c757d;
+    font-size: 14px;
+}
+
+.mt-2 {
+    margin-top: 20px;
+}
+
+.me-2 {
+    margin-right: 10px;
+}

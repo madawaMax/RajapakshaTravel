@@ -1,0 +1,14 @@
+# Local configuration (contains DB & email credentials) - never commit this
+config.php
+
+# Composer dependencies (regenerate with `composer install`)
+/vendor/
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log

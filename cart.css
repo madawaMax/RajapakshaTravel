@@ -1,0 +1,24 @@
+
+.cart-item {
+    border-bottom: 1px solid #e1e1e1;
+    padding: 15px 0;
+}
+
+.cart-item:last-child {
+    border-bottom: none;
+}
+
+.cart-summary {
+    border: 1px solid #e1e1e1;
+    padding: 20px;
+    background-color: #f9f9f9;
+}
+
+.remove-btn {
+    cursor: pointer;
+    color: #dc3545;
+}
+
+.remove-btn:hover {
+    text-decoration: underline;
+}
