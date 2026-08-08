@@ -11,12 +11,7 @@ if (!isset($_SESSION["au"])) {
 $email = $_SESSION["au"]["email"];
 
 // Ensure database connection is initialized
-if (!isset(Database::$connection) || Database::$connection === null) {
-    Database::$connection = new mysqli("localhost", "root", "Madawa@62", "rajapaksha_travel"); // Replace with your database details
-    if (Database::$connection->connect_error) {
-        die("Connection failed: " . Database::$connection->connect_error);
-    }
-}
+Database::setUpConnection();
 
 // Collect POST data
 $name = trim($_POST["n"]);
